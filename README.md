@@ -60,12 +60,11 @@ Currently contributing as a <b>Full Stack Cloud Engineer</b> at Corezen Tech whi
 </tr>
 </table>
 
-
 ## 📊 GitHub Stats
 
 <p align="center">
   <a href="https://github.com/DatlaSudeepVarma">
-    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DatlaSudeepVarma&cache_seconds=720&theme=github_dark&border_radius=10" alt="DatlaSudeepVarma's GitHub Stats" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api?username=DatlaSudeepVarma&theme=github_dark&border_radius=10" alt="DatlaSudeepVarma's GitHub Stats" />
   </a>
 
   <img width="48%" src="https://streak-stats.demolab.com/?user=DatlaSudeepVarma&theme=github_dark&hide_border=true&cache_seconds=86400" alt="DatlaSudeepVarma's GitHub Streak" />
@@ -73,14 +72,13 @@ Currently contributing as a <b>Full Stack Cloud Engineer</b> at Corezen Tech whi
 
 <p align="center">
   <a href="https://github.com/DatlaSudeepVarma">
-    <img width="40%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DatlaSudeepVarma&langs_count=8&layout=compact&theme=github_dark&border_radius=10" alt="Top Languages" />
+    <img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DatlaSudeepVarma&langs_count=8&layout=compact&theme=github_dark&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
 <div align="center">
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
 </div>
-
 
 ## 🛠️ Languages & Tools
 
