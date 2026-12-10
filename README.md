@@ -64,7 +64,7 @@ Currently contributing as a <b>Full Stack Cloud Engineer</b> at Corezen Tech whi
 
 <p align="center">
   <a href="https://github.com/DatlaSudeepVarma">
-    <img width="48%" src="https://github-stats-extended.vercel.app/api?username=DatlaSudeepVarma&theme=github_dark&border_radius=10" alt="DatlaSudeepVarma's GitHub Stats" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api?username=DatlaSudeepVarma&theme=github_dark&border_radius=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" alt="DatlaSudeepVarma's GitHub Stats" />
   </a>
 
   <img width="48%" src="https://streak-stats.demolab.com/?user=DatlaSudeepVarma&theme=github_dark&hide_border=true&cache_seconds=86400" alt="DatlaSudeepVarma's GitHub Streak" />
